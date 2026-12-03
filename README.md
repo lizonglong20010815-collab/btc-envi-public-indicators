@@ -1,6 +1,8 @@
 # BTC registry-linked environmental indicator databases
 
-Release 1.0.0, 3 December 2026. Three derived indicator tables support *Global environmental and human-activity factors and biliary tract cancer burden: an integrated study of multinational registries and multiscale biological evidence*.
+Release 1.0.1, 3 December 2026. Three derived indicator tables support *Global environmental and human-activity factors and biliary tract cancer burden: an integrated study of multinational registries and multiscale biological evidence*.
+
+Version 1.0.1 clarifies the actual JRC source-version switch in the documentation and source register. All numerical data tables are unchanged from version 1.0.0.
 
 Each table contains 2,300 registry-years: 92 registries, 1993–2017. `id_code` and `year` form the unique key. The numerical fields were compared with the exact input tables used by the environmental analyses. The tables contain no cancer-case records, HDI source data, account identifiers or local file locations. `registry_dictionary.csv` identifies the geographical units. These are registry-linked research indicators, not complete global raster products or individual exposure measurements.
 
@@ -10,7 +12,7 @@ ERA5-Land monthly temperature, precipitation and upper-soil water were combined 
 
 ## Freshwater-aquaculture indicative-domain water
 
-The primary value is annual JRC mapped water within the intersection of the fixed registry and IUCN F3.4 class-2 indicative domain, divided by the full fixed registry sampled area. The numerator and denominator use the original 16-position area sampling. The original pond calculation did not apply the GSHHG coastal-class restriction used for the separate general-water indicator. No numerical temporal filling is applied to this released primary field. A mapped zero does not demonstrate absence of real water or farming. The domain is indicative; the field is not annual observed aquaculture area, farm activity, or verified freshwater salinity. Domain and observation-support fields accompany every value.
+The primary value is annual JRC mapped water within the intersection of the fixed registry and IUCN F3.4 class-2 indicative domain, divided by the full fixed registry sampled area. Annual classes use GSW v1.4 for 1993–2015 and the official corrected GSW v1.5 YearlyHistory_2016_2021 asset for 2016–2017, exactly as in the extraction code. The numerator and denominator use the original 16-position area sampling. The original pond calculation did not apply the GSHHG coastal-class restriction used for the separate general-water indicator. No numerical temporal filling is applied to this released primary field. A mapped zero does not demonstrate absence of real water or farming. The domain is indicative; the field is not annual observed aquaculture area, farm activity, or verified freshwater salinity. Domain and observation-support fields accompany every value.
 
 ## Lake-bloom indicators
 
