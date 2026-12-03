@@ -1,0 +1,93 @@
+id_code,country_numeric,registry,country_or_territory,UN_region,UN_subregion
+3200799,32,"Argentina, Mendoza",Argentina,Americas,South America
+3600299,36,"Australia, New South Wales & Australian Capital Territory",Australia,Oceania,Australia and New Zealand
+3600399,36,"Australia, Queensland",Australia,Oceania,Australia and New Zealand
+3600499,36,"Australia, South",Australia,Oceania,Australia and New Zealand
+3600599,36,"Australia, Tasmania",Australia,Oceania,Australia and New Zealand
+3600699,36,"Australia, Victoria",Australia,Oceania,Australia and New Zealand
+3600799,36,"Australia, Western",Australia,Oceania,Australia and New Zealand
+3600899,36,"Australia, Northern Territory",Australia,Oceania,Australia and New Zealand
+4000099,40,Austria,Austria,Europe,Western Europe
+4800046,48,Bahrain: Bahraini,Bahrain,Asia,Western Asia
+11200099,112,Belarus,Belarus,Europe,Eastern Europe
+12400099,124,"Canada (Excl Nova Scotia, Northwest Territories, Nunavut, Quebec and Yukon)",Canada,Americas,Northern America
+15200199,152,"Chile, Valdivia",Chile,Americas,South America
+15600199,156,"China, Beijing City",China,Asia,Eastern Asia
+15600299,156,"China, Qidong City",China,Asia,Eastern Asia
+15600399,156,"China, Shanghai City",China,Asia,Eastern Asia
+15600799,156,"China, Jiashan County",China,Asia,Eastern Asia
+15600999,156,"China, Wuhan City",China,Asia,Eastern Asia
+15601499,156,"China, Zhongshan City",China,Asia,Eastern Asia
+15601599,156,"China, Nangang District, Harbin City",China,Asia,Eastern Asia
+15601899,156,"China, Yanting County",China,Asia,Eastern Asia
+17000199,170,"Colombia, Cali",Colombia,Americas,South America
+17000299,170,"Colombia, Bucaramanga",Colombia,Americas,South America
+17000399,170,"Colombia, Manizales",Colombia,Americas,South America
+17000499,170,"Colombia, Pasto",Colombia,Americas,South America
+19100099,191,Croatia,Croatia,Europe,Southern Europe
+19600099,196,Cyprus,Cyprus,Asia,Western Asia
+20300099,203,Czech Republic,Czechia,Europe,Eastern Europe
+20800099,208,Denmark,Denmark,Europe,Northern Europe
+21800199,218,"Ecuador, Quito",Ecuador,Americas,South America
+23300099,233,Estonia,Estonia,Europe,Northern Europe
+25000299,250,"France, Calvados",France,Europe,Western Europe
+25000399,250,"France, Doubs",France,Europe,Western Europe
+25000499,250,"France, Haut-Rhin",France,Europe,Western Europe
+25000599,250,"France, Isère",France,Europe,Western Europe
+25000699,250,"France, Somme",France,Europe,Western Europe
+25000899,250,"France, Hérault",France,Europe,Western Europe
+25001499,250,"France, Loire-Atlantique",France,Europe,Western Europe
+25001699,250,"France, Manche",France,Europe,Western Europe
+25001799,250,"France, Vendée",France,Europe,Western Europe
+25009199,250,"France, Martinique",Martinique,Americas,Caribbean
+27600299,276,"Germany, Hamburg",Germany,Europe,Western Europe
+27601299,276,"Germany, Bremen",Germany,Europe,Western Europe
+27601699,276,"Germany, Schleswig-Holstein",Germany,Europe,Western Europe
+27603099,276,"Germany, Saarland",Germany,Europe,Western Europe
+35200099,352,Iceland,Iceland,Europe,Northern Europe
+35600399,356,"India, Mumbai",India,Asia,Southern Asia
+35600499,356,"India, Chennai",India,Asia,Southern Asia
+35600799,356,"India, Barshi",India,Asia,Southern Asia
+35601199,356,"India, Dindigul Ambilikkai",India,Asia,Southern Asia
+37200099,372,Ireland,Ireland,Europe,Northern Europe
+37600099,376,Israel,Israel,Asia,Western Asia
+38001999,380,"Italy, Trento",Italy,Europe,Southern Europe
+38002999,380,"Italy, Syracuse",Italy,Europe,Southern Europe
+38003399,380,"Italy, Palermo",Italy,Europe,Southern Europe
+38003499,380,"Italy, South Tyrol",Italy,Europe,Southern Europe
+39200299,392,"Japan, Miyagi Prefecture",Japan,Asia,Eastern Asia
+41000099,410,Republic of Korea,Republic of Korea,Asia,Eastern Asia
+41400025,414,Kuwait: Kuwaiti,Kuwait,Asia,Western Asia
+42800099,428,Latvia,Latvia,Europe,Northern Europe
+44000099,440,Lithuania,Lithuania,Europe,Northern Europe
+47000099,470,Malta,Malta,Europe,Southern Europe
+52800099,528,The Netherlands,Netherlands (Kingdom of the),Europe,Western Europe
+55400099,554,New Zealand,New Zealand,Oceania,Australia and New Zealand
+57800099,578,Norway,Norway,Europe,Northern Europe
+60800299,608,"Philippines, Manila",Philippines,Asia,South-eastern Asia
+61600799,616,"Poland, Kielce",Poland,Europe,Eastern Europe
+63000099,630,Puerto Rico,Puerto Rico,Americas,Caribbean
+63400068,634,Qatar: Qatari,Qatar,Asia,Western Asia
+70500099,705,Slovenia,Slovenia,Europe,Southern Europe
+72400199,724,"Spain, Tarragona",Spain,Europe,Southern Europe
+72400299,724,"Spain, Granada",Spain,Europe,Southern Europe
+72400399,724,"Spain, Murcia",Spain,Europe,Southern Europe
+72401099,724,"Spain, Girona",Spain,Europe,Southern Europe
+72401499,724,"Spain, La Rioja",Spain,Europe,Southern Europe
+75600299,756,"Switzerland, Geneva",Switzerland,Europe,Western Europe
+75600599,756,"Switzerland, Vaud",Switzerland,Europe,Western Europe
+75600899,756,"Switzerland, Valais",Switzerland,Europe,Western Europe
+75601099,756,"Switzerland, Ticino",Switzerland,Europe,Western Europe
+75601199,756,"Switzerland, Graubünden and Glarus",Switzerland,Europe,Western Europe
+76400199,764,"Thailand, Chiang Mai",Thailand,Asia,South-eastern Asia
+76400299,764,"Thailand, Khon Kaen",Thailand,Asia,South-eastern Asia
+76400499,764,"Thailand, Songkhla",Thailand,Asia,South-eastern Asia
+76400599,764,"Thailand, Lampang",Thailand,Asia,South-eastern Asia
+79200199,792,"Türkiye, Izmir",Türkiye,Asia,Western Asia
+79200299,792,"Türkiye, Antalya",Türkiye,Asia,Western Asia
+80000299,800,"Uganda, Kyadondo County",Uganda,Africa,Eastern Africa
+82600199,826,"UK, England",United Kingdom of Great Britain and Northern Ireland,Europe,Northern Europe
+82602099,826,"UK, Scotland",United Kingdom of Great Britain and Northern Ireland,Europe,Northern Europe
+82603099,826,"UK, Northern Ireland",United Kingdom of Great Britain and Northern Ireland,Europe,Northern Europe
+82604099,826,"UK, Wales",United Kingdom of Great Britain and Northern Ireland,Europe,Northern Europe
+84008099,840,"USA, NPCR (45 States and Washington DC)",United States of America,Americas,Northern America
